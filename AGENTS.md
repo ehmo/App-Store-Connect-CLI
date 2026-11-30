@@ -244,3 +244,5 @@ Detailed guidance on specific topics (only read when needed):
 - **Git workflow, CLI structure, adding features**: `docs/CONTRIBUTING.md`
 - **API quirks (analytics, finance, sandbox)**: `docs/API_NOTES.md`
 - **Development setup, PRs**: `CONTRIBUTING.md` (root)
+
+Use Beads Rust (`br`) for issue tracking. Run `br where` to find the tracker and `br ready` to see available work.
